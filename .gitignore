@@ -1,0 +1,104 @@
+############################
+# Python
+############################
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+
+############################
+# Virtual Environments
+############################
+venv/
+.env/
+.env.*
+.venv/
+
+############################
+# IDE / Editor
+############################
+.spyproject/
+.vscode/
+.idea/
+
+############################
+# OS Junk
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# Logs / Temp
+############################
+*.log
+*.tmp
+*.bak
+*.swp
+
+############################
+# Build / Dist (PyInstaller)
+############################
+build/
+dist/
+*.spec
+
+############################
+# Model Weights & Binaries
+############################
+*.pt
+*.pth
+*.pb
+*.weights
+*.onnx
+*.tflite
+
+############################
+# Datasets (BIG – NEVER COMMIT)
+############################
+datasets/
+data/
+*.zip
+*.mp4
+*.avi
+*.mov
+
+############################
+# YOLO / Training Outputs
+############################
+runs/
+exports/
+results/
+*.csv
+*.json
+*.png
+*.jpg
+
+############################
+# DeepSORT / Cache
+############################
+*.cache
+
+############################
+# Executables / DLLs
+############################
+*.exe
+*.dll
+*.pyd
+
+############################
+# TensorFlow / YOLOv4 artifacts
+############################
+tensorflow-yolov4-tflite/mAP/
+tensorflow-yolov4-tflite/data/
+tensorflow-yolov4-tflite/android/build/
+
+############################
+# Misc Project Junk
+############################
+files.txt
+Detection.zip
+Processed.mp4
+out.mp4
